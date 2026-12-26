@@ -6,12 +6,12 @@ An end-to-end Excel analysis of 5,000 shipments (Jan 2024 to Dec 2025): data val
 
 **Author:** Joyal Jose · **Tools:** Microsoft Excel (formulas, PivotTables and PivotCharts, slicers, timeline, conditional formatting, map chart)
 
-![Dashboard](images/dashboard.png)
-![Deep Dive](images/deep_dive.png)
+![Dashboard](dashboard.png)
+![Deep Dive](deep_dive.png)
 
 *Data quality checks: all 12 pass, so no cleaning was needed.*
 
-![Data quality checks](images/data_quality_checks.png)
+![Data quality checks](data_quality_checks.png)
 
 ---
 
